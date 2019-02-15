@@ -1,1 +1,2 @@
 - [Home](https://github.com/AlfredoCU/Cine-Proyecto/wiki)
+- [Interfaz del proyecto](https://github.com/AlfredoCU/Cine-Proyecto/wiki/Interfaz-del-proyecto)
